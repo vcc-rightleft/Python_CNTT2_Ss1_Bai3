@@ -1,0 +1,12 @@
+
+print('--- HỆ THỐNG TIẾP NHẬN BỆNH NHÂN ---')
+ten_benh_nhan = input('Nhập họ và tên bệnh nhân: ')
+ma_benh_an = input('Nhập mã bệnh án:')
+khoa_kham = input('Nhập khoa/Phòng khám chỉ định: ')
+print('==============================================')
+print('         PHIẾU KHÁM BỆNH ĐIỆN TỬ')
+print('Họ và tên bệnh nhân :', ten_benh_nhan)
+print('Mã bệnh án          :', ma_benh_an)
+print('Khoa/Phòng khám     :', khoa_kham)
+print('Xác nhận: Bệnh nhân đã đăng ký khám thành công!')
+print('==============================================')
